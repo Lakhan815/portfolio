@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <p
+        id="clickme"
+        style="
+          position: absolute;
+          top: 77%;
+          border-radius: 3px;
+          border-color: #fff;
+          z-index: 99;
+        "
+      >
+        click me!
+      </p>
+      <!-- Lakhan Sprite -->
+      <div class="sprite" id="sprite"></div>
+      <!-- Menu -->
+      <div class="menu" id="menu">
+        <button id="about-me">About Me</button>
+        <button id="links">Links</button>
+        <button id="work">Work</button>
+        <button id="projects">Projects</button>
+        <button id="contact">Contact</button>
+      </div>
+      <!-- Night Mode -->
+      <div class="night-mode">
+        <button id="night-mode-button">
+          <img src="dark-mode.png" alt="Night Mode" id="night-toggle" />
+        </button>
+      </div>
+      <!-- Popup Menus -->
+      <div class="popup" id="about-me-popup">
+        <div class="header" id="about-me-header">
+          About Me
+          <button class="x-button">[x]</button>
+        </div>
+        <div class="content">
+          <div id="aboutmeminiheader">
+            <img src="cuomopack.jpg" alt="Profile Picture" id="profilepic" />
+            <div class="aboutmetext">
+              <header id="aboutmetitle">Lakhan Rana</header>
+              <p style="top: 10px; position: relative; font-size: 25px">
+                <u style="color: #74a662"
+                  ><span style="color: #74a662"
+                    >Rutgers University - New Brunswick</span
+                  ></u
+                >
+              </p>
+              <p
+                style="
+                  font-weight: normal;
+                  font-size: 15px;
+                  position: relative;
+                  top: -18px;
+                  color: rgb(74, 74, 74);
+                  text-align: left;
+                "
+              >
+                2024-2028
+              </p>
+            </div>
+          </div>
+          <p class="description">
+            Hello! I'm Lakhan Rana, a college student at Rutgers University
+            pursuing a degree in Computer Science. I'm passionate about coding,
+            web development, and technology. In my free time, I enjoy working on
+            personal projects, exploring new programming languages, and staying
+            updated with the latest tech trends. Feel free to explore my
+            portfolio to learn more about my work and interests! Hello! I'm
+            Lakhan Rana, a college student at Rutgers University pursuing a
+            degree in Computer Science. I'm passionate about coding, web
+            development, and technology. In my free time, I enjoy working on
+            personal projects, exploring new programming languages, and staying
+            updated with the latest tech trends. Feel free to explore my
+            portfolio to learn more about my work and interests! Hello! I'm
+            Lakhan Rana, a college student at Rutgers University pursuing a
+            degree in Computer Science. I'm passionate about coding, web
+            development, and technology. In my free time, I enjoy working on
+            personal projects, exploring new programming languages, and staying
+            updated with the latest tech trends. Feel free to explore my
+            portfolio to learn more about my work and interests! Hello! I'm
+            Lakhan Rana, a college student at Rutgers University pursuing a
+            degree in Computer Science. I'm passionate about coding, web
+            development, and technology. In my free time, I enjoy working on
+            personal projects, exploring new programming languages, and staying
+            updated with the latest tech trends. Feel free to explore my
+            portfolio to learn more about my work and interests!
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
