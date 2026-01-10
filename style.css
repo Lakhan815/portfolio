@@ -275,6 +275,11 @@ body.darkmode .popup {
   width: 500px;
 }
 
+#links-popup {
+  height: 200px;
+  width: 150px;
+}
+
 .popup.open {
   opacity: 1;
   z-index: 999;
