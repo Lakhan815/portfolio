@@ -1,6 +1,7 @@
 @font-face {
   font-family: "myfont"; /* A name you choose for your font */
-  src: url("./Myfont-Regular.otf") format("opentype"),
+  src:
+    url("./Myfont-Regular.otf") format("opentype"),
     url("./Myfont-Regular.ttf") format("truetype");
 }
 
@@ -333,4 +334,12 @@ body.darkmode .popup {
   display: flex;
   align-items: left;
   margin-right: 15px;
+}
+
+.popup {
+  max-width: 1000px;
+  box-sizing: border-box;
+  height: auto;
+  max-height: none;
+  overflow: visible;
 }
